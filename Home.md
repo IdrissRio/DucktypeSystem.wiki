@@ -4,8 +4,7 @@
  Dipartimento di Matematica e Informatica  
  Corso di _**Sistemi Distribuiti**_
 
-[https://upload.wikimedia.org/wikipedia/it/5/55/Logo_Università_di_Udine.svg](Università degli studi di Udine)
-
+![Università degli studi di Udine](https://github.com/IdrissRio/DucktypeSystem/blob/master/report/logo.png)
 **Ducktype System:** implementazione di un algoritmo per il problema del sottografo distribuito.
 
 
